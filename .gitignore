@@ -1,0 +1,27 @@
+# Зависимости и сборка (пересоздаются установкой)
+node_modules/
+dist/
+build/
+*.exe
+*.dll
+*.so
+*.dylib
+.turbo/
+.cache/
+
+# Секреты — НИКОГДА не коммитить
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*credentials*
+*secret*
+.credentials.json
+
+# Служебное
+.DS_Store
+Thumbs.db
+*.log
+.gstack-installed-hosts
